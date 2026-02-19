@@ -1,0 +1,38 @@
+name: luxe_habitat
+description: "Premium AR-powered furniture & decor e-commerce experience."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  provider: ^6.1.2
+  flutter_staggered_animations: ^1.1.1
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+  flutter_rating_bar: ^4.0.1
+  badges: ^3.1.2
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  lottie: ^3.3.1
+  iconsax: ^0.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/models/
